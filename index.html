@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="branco">
+        <div class="imagem" img id="foto-teclado" onclick="darZoom()" style="cursor: zoom-in;"><img src="teclado_ampliado_teclas_amarelas_letras_pretas_usb_padrao_abnt2_1151_1_00a102eb1cb4fae86f76a98006e84b63.webp"></div>
+        <div class="verde">
+        <button type="button" class="teste" onclick="window.location.href='formulario.html'">Click-me</button>
+        </div>
+    </div>
+    <form>
+</form>
+ <script>
+        function darZoom() {
+            // 1. Pega a imagem pelo id que você inventou
+            let imagem = document.getElementById("foto-teclado");
+            
+            // 2. Liga ou desliga a classe "zoom" toda vez que clicar
+            imagem.classList.toggle("zoom");
+        }
+    </script>
+</body>
+</html>

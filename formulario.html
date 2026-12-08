@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Meu Formulário</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="branco">
+    <form>
+        <label for="nome" ">Seu Nome:</label><br>
+         <input type="text" id="nome" class="select name="nome"><br><br>
+        <label for="E-mail" ">E-mail:</label><br>
+        <input type="text" id="E-mail" class="select name="E-mail" oninput="elogiarGmail()"><br><br>
+          <output id="resposta" for="email"></output><br>
+        <label for="produto">Escolha um item:</label><br>
+
+        <select id="batata" class="select" name="produto">
+              <option value="teclado">Teclado</option>
+              <option value="teclado-sem-fio">Teclado sem fio</option>
+              <option value="Mouse">Mouse</option>
+             </select><br><br>
+              <button type="submit" class="select">Enviar</button><br><br>
+        <button type="button" class="teste" onclick="window.location.href='index.html'">Voltar</button>
+    </form>
+</div>
+ <script>
+        function elogiarGmail() {
+            // 1. Pega o que foi digitado dentro do input
+            let textoDigitado = document.getElementById("E-mail").value;
+            
+            // 2. Pega a tag output onde vamos escrever a resposta
+            let caixaResposta = document.getElementById("resposta");
+
+            // 3. Verifica se o texto contém "@gmail.com"
+            if (textoDigitado.includes("@gmail.com")) {
+                caixaResposta.value = "Belo Gmail! 😎";
+            } else {
+                // Se ainda não terminou de digitar "@gmail.com", deixa vazio
+                caixaResposta.value = "you are just too strong SAITAMA ~boros";
+            }
+        }
+    </script>
+</body>
+</html>

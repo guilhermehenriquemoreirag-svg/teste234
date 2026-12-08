@@ -1,0 +1,44 @@
+.branco{
+    background-color: white;
+    width: 400px;
+    height: 400px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    margin-left: 700px;
+    margin-top: 200px;
+}
+.teste{
+  background-color: #04AA6D;
+  color: white;
+  font-size: 15px;
+  padding: 12px;
+  border-radius: 15px;
+  cursor: pointer;
+  border-color: white;
+  width: 200px;
+  height: 50px;
+}
+.teste:hover{
+     background-color: #059862;
+}
+.select{
+    background-color: #fde047; /* Um tom de amarelo */
+    padding: 8px;
+    font-size: 16px;
+}
+.imagem img{
+    width: 100%;
+    height: 100%;
+
+}
+
+#foto-teclado {
+    transition: transform 0.2s ease;
+}
+
+.zoom {
+    transform: scale(1.5);
+    cursor: zoom-out !important;
+}
